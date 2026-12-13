@@ -77,7 +77,7 @@ cd ttc-transit-delay-analysis
 git lfs pull
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install pandas sqlalchemy jupyter
+python -m pip install -r requirements.txt
 jupyter notebook DATA471_Final_Report.ipynb
 ```
 
